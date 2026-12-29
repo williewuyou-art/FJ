@@ -1,0 +1,427 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#ffffff">
+<meta name="description" content="鋒浚動力 FJ POWER｜VOLVO PENTA 台灣區授權代理商，提供船舶動力設備、安裝調適、維護與大修工程。">
+<title>鋒浚動力 FJ POWER｜船舶動力與海事工程</title>
+<style>
+:root{
+ --ink:#101820;--navy:#173b58;--navy-deep:#0d2638;--muted:#687780;
+ --line:#e5e9eb;--surface:#f5f7f8;--white:#fff;--accent:#9fb3bf;
+ --radius:22px;--max:1240px;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;scroll-padding-top:84px}
+body{margin:0;color:var(--ink);background:#fff;font-family:"Noto Sans TC","Microsoft JhengHei",Arial,sans-serif;line-height:1.72;-webkit-font-smoothing:antialiased}
+body.menu-open{overflow:hidden}
+a{color:inherit;text-decoration:none}
+button{font:inherit}
+img{display:block;max-width:100%}
+.wrap{width:min(var(--max),calc(100% - 56px));margin:auto}
+.top-rule{height:4px;background:var(--navy)}
+/* Header */
+.site-header{height:78px;position:sticky;top:0;z-index:50;background:rgba(255,255,255,.94);backdrop-filter:blur(14px);border-bottom:1px solid rgba(20,40,52,.08)}
+.header-inner{height:100%;display:flex;align-items:center;justify-content:space-between;gap:26px}
+.brand{display:inline-flex;align-items:center;gap:11px;color:var(--navy);flex-shrink:0}
+.brand-mark{width:39px;height:39px;border:1.7px solid var(--navy);display:grid;place-items:center;font-size:12px;font-weight:800;letter-spacing:-1px}
+.brand-name{font-size:17px;font-weight:750;letter-spacing:1.4px;line-height:1.15}
+.brand-en{font-size:8px;letter-spacing:1.8px;color:#84939b;margin-top:5px}
+.main-nav{display:flex;align-items:center;gap:29px;margin-left:auto;font-size:13px;color:#394850}
+.main-nav a{position:relative;padding:10px 0}
+.main-nav a:after{content:"";position:absolute;left:0;bottom:2px;width:0;height:1px;background:var(--navy);transition:width .25s}
+.main-nav a:hover:after{width:100%}
+.header-actions{display:flex;align-items:center;gap:12px}
+.header-contact{border:1px solid #aebbc2;padding:8px 15px;font-size:12px;color:var(--navy);transition:.2s}
+.header-contact:hover{background:var(--navy);color:#fff}
+.menu-trigger{width:42px;height:42px;border:1px solid var(--line);background:#fff;display:grid;place-items:center;cursor:pointer}
+.menu-glyph{width:18px;display:flex;flex-direction:column;gap:5px}
+.menu-glyph i{height:1.5px;width:100%;background:#1c3546;transition:transform .25s}
+.menu-trigger[aria-expanded="true"] .menu-glyph i:first-child{transform:translateY(3.25px) rotate(45deg)}
+.menu-trigger[aria-expanded="true"] .menu-glyph i:last-child{transform:translateY(-3.25px) rotate(-45deg)}
+/* Hero */
+.hero{min-height:min(720px,calc(100svh - 82px));min-height:650px;position:relative;display:flex;align-items:center;overflow:hidden;color:#fff;background:#1c3b51 url('https://fjpower-vp.com/wp-content/uploads/2026/08/261498_0-1024x684.jpg') center 48%/cover no-repeat}
+.hero:before{content:"";position:absolute;inset:0;background:linear-gradient(90deg,rgba(6,24,37,.76) 0%,rgba(6,24,37,.40) 48%,rgba(6,24,37,.08) 100%)}
+.hero:after{content:"";position:absolute;inset:auto 0 0;height:140px;background:linear-gradient(transparent,rgba(5,21,33,.35))}
+.hero-content{position:relative;z-index:2;padding:100px 0 112px;max-width:760px}
+.hero-kicker{font-size:10px;letter-spacing:3px;color:#d9e4e9;margin-bottom:20px}
+.hero h1{font-size:clamp(42px,5.7vw,72px);font-weight:600;line-height:1.18;letter-spacing:.3px;margin:0 0 22px}
+.hero p{font-size:16px;line-height:1.9;color:#e2eaf0;max-width:570px;margin:0 0 32px}
+.hero-buttons{display:flex;flex-wrap:wrap;gap:12px}
+.pill{display:inline-flex;align-items:center;justify-content:center;gap:12px;padding:12px 23px;border-radius:99px;font-size:13px;font-weight:600;transition:transform .22s,background .22s,color .22s}
+.pill:hover{transform:translateY(-2px)}
+.pill-white{background:#fff;color:#16364d}
+.pill-outline{border:1px solid rgba(255,255,255,.78);color:#fff}
+.pill-outline:hover{background:#fff;color:var(--navy)}
+.hero-index{position:absolute;z-index:2;right:max(28px,calc((100vw - var(--max))/2));bottom:28px;font-size:10px;letter-spacing:2px;color:#e0e8ec}
+/* Trust strip */
+.trust-strip{border-bottom:1px solid var(--line);background:#fff}
+.trust-inner{min-height:76px;display:flex;align-items:center;justify-content:space-between;gap:28px}
+.trust-title{font-size:15px;font-weight:650;color:var(--navy)}
+.trust-note{font-size:10px;letter-spacing:1.5px;color:#819098}
+/* Sections */
+.section{padding:104px 0}
+.section.soft{background:var(--surface)}
+.section-heading{display:flex;align-items:flex-end;justify-content:space-between;gap:40px;margin-bottom:38px}
+.eyebrow{font-size:10px;letter-spacing:2.6px;color:#89979e;margin-bottom:10px}
+h2{font-size:clamp(29px,3.2vw,41px);line-height:1.34;font-weight:600;letter-spacing:-.35px;color:#142f43;margin:0}
+.section-intro{max-width:480px;font-size:14px;color:var(--muted);line-height:1.9;margin:0}
+.inline-link{display:inline-flex;align-items:center;gap:12px;margin-top:17px;padding-bottom:5px;border-bottom:1px solid #aebdc5;color:var(--navy);font-size:13px;font-weight:600}
+.inline-link span{font-size:18px;font-weight:400;transition:transform .2s}
+.inline-link:hover span{transform:translateX(5px)}
+/* Large service tiles */
+.service-feature-grid{display:grid;grid-template-columns:1fr 1fr;gap:18px}
+.service-feature{position:relative;min-height:475px;border-radius:var(--radius);overflow:hidden;background:#223e52;color:#fff;display:flex;align-items:flex-end;isolation:isolate}
+.service-feature:before{content:"";position:absolute;z-index:-2;inset:0;background-size:cover;background-position:center;transition:transform .7s cubic-bezier(.2,.7,.2,1)}
+.service-feature:after{content:"";position:absolute;z-index:-1;inset:0;background:linear-gradient(0deg,rgba(4,19,29,.82),rgba(4,19,29,.06) 72%)}
+.service-feature:hover:before{transform:scale(1.045)}
+.service-feature.product:before{background-image:url('https://fjpower-vp.com/wp-content/uploads/2026/08/261500_0-1024x768.jpg')}
+.service-feature.engineering:before{background-image:url('https://fjpower-vp.com/wp-content/uploads/2026/08/261502_0-1024x768.jpg')}
+.feature-copy{width:100%;padding:34px 36px 32px}
+.feature-label{font-size:10px;letter-spacing:2px;color:#d2dfe5}
+.feature-copy h3{font-size:27px;font-weight:600;margin:9px 0 7px}
+.feature-copy p{font-size:13px;color:#e0e8ec;margin:0;max-width:440px}
+.feature-copy .inline-link{color:#fff;border-color:#d0dce2}
+/* Services grid */
+.service-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:14px}
+.service-card{min-height:176px;padding:26px 25px 24px;background:#fff;border:1px solid var(--line);border-radius:15px;transition:transform .25s,border-color .25s,box-shadow .25s}
+.service-card:hover{transform:translateY(-4px);border-color:#b7c7cf;box-shadow:0 12px 28px rgba(21,47,67,.06)}
+.service-number{font-size:10px;letter-spacing:1.6px;color:#92a0a7}
+.service-card h3{font-size:18px;color:var(--navy);font-weight:600;margin:12px 0 7px}
+.service-card p{font-size:12px;line-height:1.8;color:var(--muted);margin:0}
+/* About */
+.about-layout{display:grid;grid-template-columns:1.06fr .94fr;gap:68px;align-items:center}
+.about-photo{height:500px;border-radius:var(--radius);overflow:hidden;background:#dbe3e7 url('https://fjpower-vp.com/wp-content/uploads/2026/11/%E5%9C%96%E7%89%871-1-scaled.png') center/cover no-repeat;position:relative}
+.photo-caption{position:absolute;left:0;bottom:0;padding:12px 18px;background:var(--navy);color:#fff;font-size:10px;letter-spacing:1.3px}
+.about-copy p{font-size:14px;line-height:2;color:var(--muted);margin:17px 0}
+.about-metrics{display:grid;grid-template-columns:1fr 1fr;margin-top:28px;border-top:1px solid var(--line)}
+.metric{padding:17px 15px 13px 0;border-bottom:1px solid var(--line)}
+.metric strong{display:block;color:var(--navy);font-size:21px;font-weight:650;line-height:1.35}
+.metric span{font-size:11px;color:#829098}
+/* Support panel */
+.support-panel{display:grid;grid-template-columns:.82fr 1.18fr;gap:48px;align-items:center;padding:45px 48px;background:#eaf0f3;border-radius:var(--radius)}
+.volvo-word{font-size:28px;font-weight:750;letter-spacing:2px;color:#173b58}
+.volvo-caption{font-size:9px;letter-spacing:2px;color:#7e8d95}
+.support-copy p{font-size:13px;color:#5f6e76;line-height:1.9;margin:14px 0 0}
+.support-items{display:grid;grid-template-columns:1fr 1fr;gap:0 24px}
+.support-items span{padding:12px 0;border-bottom:1px solid #cbd7dd;font-size:13px;color:#344d5b}
+/* Three-stage service */
+.process-grid{display:grid;grid-template-columns:repeat(3,1fr);border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+.process{padding:29px 28px 30px 0}
+.process+.process{padding-left:28px;border-left:1px solid var(--line)}
+.process small{font-size:10px;letter-spacing:1.5px;color:#92a0a7}
+.process h3{font-size:20px;color:var(--navy);margin:10px 0 6px}
+.process p{font-size:13px;color:var(--muted);line-height:1.85;margin:0}
+.maintenance-layout{display:grid;grid-template-columns:1fr 1fr;gap:55px;align-items:center;margin-top:58px}
+.maintenance-photo{height:340px;border-radius:var(--radius);background:#dce5e9 url('https://fjpower-vp.com/wp-content/uploads/2026/08/684262_0-1024x771.jpg') center/cover}
+.maintenance-copy p{font-size:13px;color:var(--muted);margin:13px 0}
+.maintenance-list{list-style:none;margin:18px 0 0;padding:0}
+.maintenance-list li{padding:10px 0;border-bottom:1px solid var(--line);font-size:13px;color:#53636c}
+.maintenance-list li:before{content:"—";color:#8da1ad;margin-right:12px}
+/* Partners */
+.partner-bar{display:flex;align-items:center;justify-content:space-between;gap:30px;padding:27px 32px;border:1px solid var(--line);border-radius:14px;background:#fff}
+.partner-names{font-size:16px;font-weight:600;color:var(--navy)}
+.partner-sub{font-size:10px;letter-spacing:1.7px;color:#89979e}
+/* Gallery */
+.gallery-grid{display:grid;grid-template-columns:1.18fr .82fr .82fr;grid-template-rows:205px 205px;gap:12px}
+.gallery-item{position:relative;border-radius:14px;overflow:hidden;background:#d9e2e6;background-size:cover;background-position:center}
+.gallery-item:first-child{grid-row:span 2;background-image:url('https://fjpower-vp.com/wp-content/uploads/2026/08/261498_0-1024x684.jpg')}
+.gallery-item:nth-child(2){background-image:url('https://fjpower-vp.com/wp-content/uploads/2026/08/684262_0-1024x771.jpg')}
+.gallery-item:nth-child(3){background-image:url('https://fjpower-vp.com/wp-content/uploads/2026/08/684263_0-1024x768.jpg')}
+.gallery-item:nth-child(4){background-image:url('https://fjpower-vp.com/wp-content/uploads/2026/08/261504_0-1024x768.jpg')}
+.gallery-item:nth-child(5){background-image:url('https://fjpower-vp.com/wp-content/uploads/2026/08/261500_0-1024x768.jpg')}
+.gallery-item:after{content:"";position:absolute;inset:50% 0 0;background:linear-gradient(transparent,rgba(0,0,0,.22))}
+.gallery-item{transition:transform .3s}.gallery-item:hover{transform:scale(.99)}
+/* Contact / footer */
+.contact-band{padding:68px 0;background:var(--navy-deep);color:#fff}
+.contact-inner{display:flex;align-items:center;justify-content:space-between;gap:30px}
+.contact-band h2{font-size:clamp(26px,3vw,35px);color:#fff}
+.contact-band p{font-size:13px;color:#d1dce2;margin:9px 0 0}
+.contact-band .pill{background:#fff;color:var(--navy);white-space:nowrap}
+footer{background:#0a2030;color:#dce5e9;padding:45px 0 20px}
+.footer-grid{display:grid;grid-template-columns:1.3fr 1fr 1fr;gap:40px}
+.footer-brand{font-size:18px;font-weight:700;letter-spacing:1px}
+.footer-grid h4{font-size:12px;color:#fff;font-weight:600;margin:0 0 12px}
+.footer-grid p,.footer-grid li{font-size:12px;color:#b8c6ce}
+.footer-grid ul{list-style:none;margin:0;padding:0}.footer-grid li{margin:6px 0}
+.footer-grid a:hover{color:#fff;text-decoration:underline}
+.copyright{border-top:1px solid #ffffff24;margin-top:30px;padding-top:15px;font-size:10px;color:#91a5b0}
+/* Responsive menu: mobile full-screen fade, desktop left drawer */
+.menu-shade{position:fixed;inset:0;z-index:90;background:rgba(8,22,32,.48);opacity:0;visibility:hidden;transition:opacity .3s,visibility .3s}
+.menu-shade.open{opacity:1;visibility:visible}
+.menu-drawer{position:fixed;z-index:91;background:#fff;overflow-y:auto;box-shadow:0 15px 48px rgba(0,0,0,.16)}
+.menu-drawer.open{transform:translateX(0)}
+.drawer-head{height:78px;padding:0 30px;border-bottom:1px solid var(--line);display:flex;align-items:center;justify-content:space-between}
+.drawer-kicker{font-size:10px;letter-spacing:2px;color:#87949b}
+.drawer-close{width:40px;height:40px;border:0;border-radius:50%;background:#f1f3f4;color:#263b49;font-size:24px;cursor:pointer}
+.drawer-links{padding:19px 30px 25px}
+.drawer-links a{display:flex;justify-content:space-between;align-items:center;padding:16px 0;border-bottom:1px solid #edf0f1;color:#1d394e;font-size:18px;font-weight:550}
+.drawer-links small{font-size:10px;letter-spacing:1.4px;color:#9aa6ac;font-weight:400}
+.drawer-foot{margin:0 30px 30px;padding-top:19px;border-top:1px solid var(--line);font-size:11px;color:#78868e;line-height:2}
+@media(min-width:801px){.menu-drawer{left:0;top:0;bottom:0;width:min(430px,88vw);transform:translateX(-105%);transition:transform .36s cubic-bezier(.2,.7,.2,1)}}
+@media(max-width:800px){
+ .wrap{width:calc(100% - 40px)}
+ .site-header{height:68px}.main-nav,.header-contact{display:none}
+ .hero{min-height:590px;background-position:58% center}.hero-content{padding:85px 0 100px}.hero h1{font-size:clamp(40px,8vw,54px)}
+ .menu-drawer{inset:0;opacity:0;visibility:hidden;transform:translateY(10px);transition:opacity .3s,transform .3s,visibility .3s}
+ .menu-drawer.open{opacity:1;visibility:visible;transform:translateY(0)}
+ .drawer-head{height:68px;padding:0 23px}.drawer-links{padding:15px 24px}.drawer-links a{font-size:20px;padding:17px 0}.drawer-foot{margin:0 24px 25px}
+ .section{padding:72px 0}.section-heading{display:block}.section-intro{margin-top:15px}
+ .service-feature-grid{grid-template-columns:1fr}.service-feature{min-height:370px}
+ .service-grid{grid-template-columns:1fr 1fr}
+ .about-layout{grid-template-columns:1fr;gap:30px}.about-photo{height:340px}
+ .support-panel{grid-template-columns:1fr;padding:30px;gap:25px}
+ .process-grid{grid-template-columns:1fr}.process,.process+.process{padding:22px 0;border-left:0;border-bottom:1px solid var(--line)}
+ .maintenance-layout{grid-template-columns:1fr;gap:28px}.maintenance-photo{height:290px}
+ .gallery-grid{grid-template-rows:175px 140px 140px}
+ .contact-inner{align-items:flex-start;flex-direction:column}
+ .footer-grid{grid-template-columns:1fr 1fr}.footer-grid>div:first-child{grid-column:span 2}
+}
+@media(max-width:480px){
+ .wrap{width:calc(100% - 32px)}
+ .hero{min-height:560px}.hero h1{font-size:40px}.hero p{font-size:14px}
+ .trust-inner{align-items:flex-start;flex-direction:column;justify-content:center;gap:3px;padding:16px 0}.trust-title{font-size:14px}.trust-note{font-size:9px}
+ .section{padding:60px 0}
+ .service-grid{grid-template-columns:1fr}.service-card{min-height:0}
+ .feature-copy{padding:27px 25px}.feature-copy h3{font-size:23px}
+ .about-photo{height:270px}.about-metrics{grid-template-columns:1fr 1fr}
+ .support-panel{padding:23px}.support-items{grid-template-columns:1fr}
+ .gallery-grid{grid-template-columns:1fr 1fr;grid-template-rows:145px 115px 115px;gap:8px}.gallery-item:first-child{grid-row:span 2}
+ .partner-bar{align-items:flex-start;flex-direction:column;padding:22px}
+ .footer-grid{grid-template-columns:1fr}.footer-grid>div:first-child{grid-column:auto}
+}
+body.menu-open{overflow:hidden}
+.menu-trigger:focus-visible,.drawer-close:focus-visible,.drawer-links a:focus-visible,.header-contact:focus-visible{outline:2px solid #668ba1;outline-offset:3px}
+
+.faq-list{max-width:850px;margin-left:auto;border-top:1px solid var(--line)}
+.faq-list details{border-bottom:1px solid var(--line);padding:19px 2px}
+.faq-list summary{list-style:none;display:flex;align-items:center;justify-content:space-between;gap:20px;cursor:pointer;color:var(--navy);font-size:15px;font-weight:600}
+.faq-list summary::-webkit-details-marker{display:none}
+.faq-list summary:after{content:"＋";font-size:21px;font-weight:300;color:#82949e;transition:transform .2s}
+.faq-list details[open] summary:after{content:"－"}
+.faq-list details p{font-size:13px;color:var(--muted);line-height:1.9;margin:12px 35px 2px 0}
+
+/* Scroll reveal: fades in on entering, fades out on leaving; staggered cards */
+.reveal{opacity:0;transform:translateY(32px);transition:opacity .78s ease,transform .78s cubic-bezier(.2,.65,.25,1);will-change:opacity,transform}
+.reveal.from-left{transform:translateX(-28px)}.reveal.from-right{transform:translateX(28px)}
+.reveal.visible{opacity:1;transform:translate(0,0)}
+.delay-1{transition-delay:.10s}.delay-2{transition-delay:.19s}.delay-3{transition-delay:.28s}
+@media(prefers-reduced-motion:reduce){
+ html{scroll-behavior:auto}
+ *,*:before,*:after{transition-duration:.01ms!important;animation-duration:.01ms!important}
+ .reveal,.reveal.from-left,.reveal.from-right{opacity:1;transform:none;transition:none}
+}
+</style>
+</head>
+<body>
+<div class="top-rule"></div>
+<header class="site-header">
+ <div class="wrap header-inner">
+  <a class="brand" href="#home" aria-label="鋒浚動力首頁">
+   <div class="brand-mark">FJ</div><div><div class="brand-name">鋒浚動力</div><div class="brand-en">FJ POWER CO., LTD.</div></div>
+  </a>
+  <nav class="main-nav" aria-label="主要導覽">
+   <a href="#business">服務與產品</a><a href="#company">關於我們</a><a href="#process">服務策略</a><a href="#faq">常見問題</a><a href="#gallery">照片欣賞</a>
+  </nav>
+  <div class="header-actions"><a class="header-contact" href="#contact">聯絡我們</a>
+   <button class="menu-trigger" id="openMenu" aria-label="開啟網站選單" aria-controls="menuDrawer" aria-expanded="false"><span class="menu-glyph"><i></i><i></i></span></button>
+  </div>
+ </div>
+</header>
+
+<div class="menu-shade" id="menuShade"></div>
+<aside class="menu-drawer" id="menuDrawer" role="dialog" aria-modal="true" aria-label="網站選單" aria-hidden="true">
+ <div class="drawer-head"><span class="drawer-kicker">FJ POWER　/　MENU</span><button class="drawer-close" id="closeMenu" aria-label="關閉選單">×</button></div>
+ <nav class="drawer-links">
+  <a href="#home">首頁 <small>HOME</small></a>
+  <a href="#business">服務與產品 <small>SERVICES & PRODUCTS</small></a>
+  <a href="#company">關於我們 <small>ABOUT US</small></a>
+  <a href="#process">服務策略 <small>OUR APPROACH</small></a>
+  <a href="#faq">常見問題 <small>FAQ</small></a>
+  <a href="#partners">合作夥伴 <small>PARTNERS</small></a>
+  <a href="#gallery">照片欣賞 <small>GALLERY</small></a>
+  <a href="#contact">聯絡我們 <small>CONTACT</small></a>
+ </nav>
+ <div class="drawer-foot">鋒浚動力有限公司<br>VOLVO PENTA 台灣區授權代理商<br>高雄市前鎮區新衙路296巷70之6號</div>
+</aside>
+
+<main id="main">
+<section class="hero" id="home">
+ <div class="wrap hero-content reveal">
+  <div class="hero-kicker">FJ POWER　/　MARINE POWER & ENGINEERING</div>
+  <h1>為每一段航程，<br>提供可靠動力。</h1>
+  <p>從船舶動力設備、原廠技術支援到維護工程，鋒浚動力整合產品與專業服務，陪伴每一次出航。</p>
+  <div class="hero-buttons"><a class="pill pill-white" href="#business">探索服務項目　<span>→</span></a><a class="pill pill-outline" href="#contact">聯絡技術團隊</a></div>
+ </div>
+ <div class="hero-index">MARINE ENGINEERING　·　TAIWAN</div>
+</section>
+
+<div class="trust-strip"><div class="wrap trust-inner">
+ <div class="trust-title reveal">VOLVO PENTA 台灣區授權代理商</div>
+ <div class="trust-note reveal delay-1">MARINE ENGINES　·　GENSET　·　DRIVE SYSTEMS　·　SERVICE</div>
+</div></div>
+
+<section class="section" id="business"><div class="wrap">
+ <div class="section-heading reveal">
+  <div><div class="eyebrow">WHAT WE DO</div><h2>從設備到工程，<br>整合船舶動力需求。</h2></div>
+  <p class="section-intro">從產品諮詢、設備安裝到維護檢修，提供船舶動力系統所需的整合服務，讓客戶有清楚且持續的技術窗口。</p>
+ </div>
+ <div class="service-feature-grid">
+  <a class="service-feature product reveal" href="#support"><div class="feature-copy"><div class="feature-label">01　PRODUCTS & SYSTEMS</div><h3>船舶動力設備</h3><p>船用主機、發電機組、驅動裝置與原廠零配件。</p><span class="inline-link">了解產品 <span>→</span></span></div></a>
+  <a class="service-feature engineering reveal delay-1" href="#capabilities"><div class="feature-copy"><div class="feature-label">02　ENGINEERING SERVICES</div><h3>工程與維護服務</h3><p>引擎安裝、軸系校正、減速機整修與船舶歲修。</p><span class="inline-link">了解服務 <span>→</span></span></div></a>
+ </div>
+</div></section>
+
+<section class="section soft" id="capabilities"><div class="wrap">
+ <div class="section-heading reveal">
+  <div><div class="eyebrow">ENGINEERING CAPABILITY</div><h2>專業技術，落實在每個細節。</h2></div>
+  <p class="section-intro">依照船舶用途與設備狀況，安排檢查、施工、維護及技術協作，協助設備保持穩定運作。</p>
+ </div>
+ <div class="service-grid">
+  <article class="service-card reveal"><div class="service-number">01 / INSTALLATION</div><h3>引擎安裝調適</h3><p>船用引擎定位、安裝、系統連接與運轉調校。</p></article>
+  <article class="service-card reveal delay-1"><div class="service-number">02 / ALIGNMENT</div><h3>軸系校正</h3><p>引擎與傳動軸對位，確認安裝精度與傳動狀態。</p></article>
+  <article class="service-card reveal delay-2"><div class="service-number">03 / OVERHAUL</div><h3>減速機整修</h3><p>傳動設備檢查、維護及必要零件更換。</p></article>
+  <article class="service-card reveal"><div class="service-number">04 / INSPECTION</div><h3>船舶檢驗</h3><p>引擎、驅動裝置及相關設備狀態檢查。</p></article>
+  <article class="service-card reveal delay-1"><div class="service-number">05 / MAINTENANCE</div><h3>船舶歲修</h3><p>定期保養、故障檢修、零件更換與性能確認。</p></article>
+  <article class="service-card reveal delay-2"><div class="service-number">06 / SUPERVISION</div><h3>船舶監造</h3><p>設備配置、施工進度與工程品質管理。</p></article>
+ </div>
+</div></section>
+
+
+<section class="section soft" id="faq"><div class="wrap">
+ <div class="section-heading reveal">
+  <div><div class="eyebrow">HELP & INFORMATION</div><h2>常見問題。</h2></div>
+  <p class="section-intro">關於技術服務與設備交期，先為您整理常見資訊。如有個別設備問題，歡迎直接聯繫。</p>
+ </div>
+ <div class="faq-list reveal">
+  <details><summary>如何聯絡技術人員確認問題？</summary><p>請將您的聯絡方式與問題發送至本公司信箱 admin@fjpower.com.tw，待內容確認後，將轉由專業人員主動聯繫。</p></details>
+  <details><summary>訂單確認後，交期為多久？</summary><p>在有貨的情況下，原則上以二週為準，實際交期依原廠最終確認而定。</p></details>
+ </div>
+</div></section>
+
+<section class="section" id="company"><div class="wrap about-layout">
+ <div class="about-photo reveal from-left"><div class="photo-caption">FJ POWER　/　VOLVO PENTA TAIWAN</div></div>
+ <div class="about-copy reveal from-right">
+  <div class="eyebrow">ABOUT FJ POWER</div><h2>專注船舶動力，<br>重視每一項託付。</h2>
+  <p>鋒浚動力有限公司 FJ POWER CO., LTD. 成立於民國 113 年 11 月，團隊前身為民國 110 年成立之鋒浚企業社，為 VOLVO PENTA 台灣區授權代理商。</p>
+  <p>專注於海事柴油主機、船舶發電機組及輔機系統之銷售、安裝、維護與大修工程，具備原廠技術支援、VODIA 專用診斷工具與原廠零配件供應資源。</p>
+  <div class="about-metrics">
+   <div class="metric"><strong>95+</strong><span>履約經驗</span></div>
+   <div class="metric"><strong>100%</strong><span>全生命週期技術支援</span></div>
+  </div>
+  <a class="inline-link" href="#contact">與我們聯繫 <span>→</span></a>
+ </div>
+</div></section>
+
+<section class="section soft" id="support"><div class="wrap">
+ <div class="section-heading reveal">
+  <div><div class="eyebrow">GENUINE SUPPORT</div><h2>原廠資源與技術支援。</h2></div>
+  <p class="section-intro">透過原廠技術資訊、專用診斷工具與零件供應，協助客戶掌握設備狀況，安排合適的維護與檢修。</p>
+ </div>
+ <div class="support-panel reveal">
+  <div class="support-copy"><div class="volvo-word">VOLVO PENTA</div><div class="volvo-caption">MARINE & INDUSTRIAL POWER SYSTEMS</div><p>鋒浚動力為 VOLVO PENTA 台灣區授權代理商，提供產品諮詢與售後服務。實際產品供應及服務範圍依原廠授權內容為準。</p><a class="inline-link" href="https://www.volvopenta.com/" target="_blank" rel="noopener">前往 VOLVO PENTA 官網 <span>↗</span></a></div>
+  <div class="support-items"><span>船用柴油主機</span><span>船舶發電機組</span><span>驅動與傳動設備</span><span>VODIA 診斷支援</span><span>原廠零件與配件</span><span>維護與故障檢修</span></div>
+ </div>
+</div></section>
+
+<section class="section" id="process"><div class="wrap">
+ <div class="section-heading reveal">
+  <div><div class="eyebrow">OUR SERVICE APPROACH</div><h2>預防、回應、支援。<br>讓維護成為營運保障。</h2></div>
+  <p class="section-intro">定期保養能提前排除設備隱患、延長設備壽命，讓維修成本更可控，讓船舶運作更順暢。</p>
+ </div>
+ <div class="process-grid">
+  <div class="process reveal"><small>01　PREVENT</small><h3>預防</h3><p>定期檢查與保養計畫，在問題發生前先排除風險。</p></div>
+  <div class="process reveal delay-1"><small>02　RESPOND</small><h3>回應</h3><p>建立快速反應機制，依需求安排專業團隊到場處理。</p></div>
+  <div class="process reveal delay-2"><small>03　SUPPORT</small><h3>支援</h3><p>提供技術文件與零件供應，協助設備長期穩定運作。</p></div>
+ </div>
+ <div class="maintenance-layout">
+  <div class="maintenance-photo reveal from-left"></div>
+  <div class="maintenance-copy reveal from-right"><div class="eyebrow">MAINTENANCE & FOLLOW-UP</div><h2>從檢測到追蹤，<br>維護流程完整可循。</h2><p>依設備狀況與原廠規範安排維護，並留下檢查及施工紀錄。</p>
+   <ul class="maintenance-list"><li>檢測評估，全面檢查引擎狀態</li><li>依原廠規範執行維護與保養</li><li>大修後性能測試，確認運作效能</li><li>服務報告追蹤，提供紀錄與建議</li></ul>
+  </div>
+ </div>
+</div></section>
+
+<section class="section soft" id="partners"><div class="wrap">
+ <div class="section-heading reveal"><div><div class="eyebrow">OUR PARTNERS</div><h2>合作夥伴。</h2></div><p class="section-intro">攜手合作，整合資源，提供更完整的船舶動力服務。</p></div>
+ <div class="partner-bar reveal"><div><div class="partner-names">大世船舶企業社　＆　德越宏業有限公司</div><div class="partner-sub">PARTNERSHIP　/　WORKING TOGETHER</div></div><div class="partner-sub">攜手經銷・共同啟航</div></div>
+</div></section>
+
+<section class="section" id="gallery"><div class="wrap">
+ <div class="section-heading reveal"><div><div class="eyebrow">PROJECT GALLERY</div><h2>照片欣賞。</h2></div><p class="section-intro">船舶、設備與工程現場紀錄，呈現實際服務內容與團隊經驗。</p></div>
+ <div class="gallery-grid">
+  <div class="gallery-item reveal" role="img" aria-label="船舶工程照片"></div>
+  <div class="gallery-item reveal delay-1" role="img" aria-label="船舶設備照片"></div>
+  <div class="gallery-item reveal delay-2" role="img" aria-label="船舶現場照片"></div>
+  <div class="gallery-item reveal" role="img" aria-label="工程照片"></div>
+  <div class="gallery-item reveal delay-1" role="img" aria-label="船舶維護照片"></div>
+ </div>
+</div></section>
+
+<section class="contact-band" id="contact"><div class="wrap contact-inner reveal">
+ <div><div class="eyebrow" style="color:#b8c9d2">CONTACT FJ POWER</div><h2>專業、快速、可靠。</h2><p>有船舶設備、維護或工程需求，歡迎與鋒浚動力聯繫。</p></div>
+ <a class="pill" href="mailto:admin@fjpower.com.tw">聯絡技術團隊　→</a>
+</div></section>
+</main>
+
+<footer><div class="wrap">
+ <div class="footer-grid">
+  <div><div class="footer-brand">鋒浚動力 FJ POWER</div><p>VOLVO PENTA 台灣區授權代理商<br>船舶動力設備・安裝・維護・大修工程</p></div>
+  <div><h4>服務項目</h4><ul><li><a href="#business">船用引擎與驅動裝置</a></li><li><a href="#capabilities">安裝與工程服務</a></li><li><a href="#process">維護與大修工程</a></li><li><a href="#support">原廠零件與技術支援</a></li></ul></div>
+  <div><h4>聯絡我們</h4><ul><li>TEL：<a href="tel:+88677160916">+886 7 716 0916</a></li><li>Email：<a href="mailto:admin@fjpower.com.tw">admin@fjpower.com.tw</a></li><li>地址：806034 高雄市前鎮區新衙路296巷70之6號</li></ul></div>
+ </div>
+ <div class="copyright">版權所有 © 2026 FJ Power Co., LTD.</div>
+</div></footer>
+
+<script>
+/* Navigation drawer: mobile fullscreen fade / desktop left slide-out */
+const drawer=document.getElementById('menuDrawer');
+const shade=document.getElementById('menuShade');
+const openButton=document.getElementById('openMenu');
+const closeButton=document.getElementById('closeMenu');
+function openMenu(){
+ drawer.classList.add('open');shade.classList.add('open');
+ document.body.classList.add('menu-open');
+ drawer.setAttribute('aria-hidden','false');
+ openButton.setAttribute('aria-expanded','true');
+ closeButton.focus();
+}
+function closeMenu(){
+ drawer.classList.remove('open');shade.classList.remove('open');
+ document.body.classList.remove('menu-open');
+ drawer.setAttribute('aria-hidden','true');
+ openButton.setAttribute('aria-expanded','false');
+ openButton.focus();
+}
+openButton.addEventListener('click',openMenu);
+closeButton.addEventListener('click',closeMenu);
+shade.addEventListener('click',closeMenu);
+drawer.querySelectorAll('a[href^="#"]').forEach(link=>link.addEventListener('click',closeMenu));
+document.addEventListener('keydown',event=>{
+ if(!drawer.classList.contains('open'))return;
+ if(event.key==='Escape'){closeMenu();return;}
+ if(event.key==='Tab'){
+  const focusable=[...drawer.querySelectorAll('a,button')].filter(el=>!el.disabled);
+  const first=focusable[0],last=focusable[focusable.length-1];
+  if(event.shiftKey&&document.activeElement===first){event.preventDefault();last.focus();}
+  else if(!event.shiftKey&&document.activeElement===last){event.preventDefault();first.focus();}
+ }
+});
+
+/* Scroll reveal: fade in on entering viewport, fade out on leaving viewport */
+const revealTargets=document.querySelectorAll('.reveal');
+if('IntersectionObserver' in window){
+ const revealObserver=new IntersectionObserver((entries)=>{
+  entries.forEach(entry=>{
+   if(entry.isIntersecting)entry.target.classList.add('visible');
+   else entry.target.classList.remove('visible');
+  });
+ },{threshold:0.13,rootMargin:'0px 0px -4% 0px'});
+ revealTargets.forEach(target=>revealObserver.observe(target));
+}else{
+ revealTargets.forEach(target=>target.classList.add('visible'));
+}
+</script>
+</body>
+</html>
